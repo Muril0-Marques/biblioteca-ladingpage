@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca Comunitária Saber</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Biblioteca Comunitária Saber</h1>
+
+        <p>Um espaço dedicado à leitura, educação e cultura.</p>
+
+        <!-- Botões de interação -->
+        <div class="botoes-cabecalho">
+
+            <button type="button" id="temaToggle">
+                Alterar tema
+            </button>
+
+            <button type="button" id="botaoBoasVindas">
+                Mensagem de boas-vindas
+            </button>
+
+        </div>
+
+        <!-- Data e hora -->
+        <p id="dataHora"></p>
+
+        <!-- Mensagem de boas-vindas -->
+        <p id="mensagemBoasVindas" aria-live="polite"></p>
+
+        <!-- Menu de navegação -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#horario">Horários</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main>
+
+        <!-- Apresentação -->
+        <section id="inicio">
+
+            <h2>Bem-vindo à nossa Biblioteca!</h2>
+
+            <p class="destaque">
+                A Biblioteca Comunitária Saber é um espaço dedicado
+                à leitura, à educação e à cultura, aberto para toda
+                a comunidade.
+            </p>
+
+            <p>
+                Nosso objetivo é incentivar o conhecimento e
+                proporcionar oportunidades de aprendizagem para
+                crianças, jovens, adultos e idosos.
+            </p>
+
+            <p>
+                Aqui você encontra livros, atividades educativas
+                e um ambiente adequado para leitura e estudos.
+            </p>
+
+        </section>
+
+        <!-- Sobre a biblioteca -->
+        <section id="sobre">
+
+            <h2>Conheça nossa Biblioteca</h2>
+
+            <p>
+                Nossa biblioteca oferece um ambiente organizado,
+                acolhedor e acessível para todos os visitantes.
+            </p>
+
+            <img
+                src="imagens/biblioteca.png"
+                alt="Interior da Biblioteca Comunitária Saber, com estantes de livros, mesas de leitura e ambiente acolhedor."
+            >
+
+        </section>
+
+        <!-- Lista de serviços -->
+        <section id="servicos">
+
+            <h2>Serviços e Atividades</h2>
+
+            <p>
+                Confira algumas das atividades oferecidas
+                pela Biblioteca Comunitária Saber:
+            </p>
+
+            <ul>
+                <li>Empréstimo de livros</li>
+                <li>Leitura no local</li>
+                <li>Atividades educativas</li>
+                <li>Oficinas de leitura</li>
+                <li>Atividades culturais</li>
+                <li>Espaço para estudos e pesquisas</li>
+            </ul>
+
+        </section>
+
+        <!-- Tabela de horários -->
+        <section id="horario">
+
+            <h2>Horário de Funcionamento</h2>
+
+            <p>
+                Confira os dias e horários de atendimento
+                da nossa biblioteca:
+            </p>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Dia da Semana</th>
+                        <th>Horário de Atendimento</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Segunda-feira</td>
+                        <td>08h às 17h</td>
+                    </tr>
+
+                    <tr>
+                        <td>Terça-feira</td>
+                        <td>08h às 17h</td>
+                    </tr>
+
+                    <tr>
+                        <td>Quarta-feira</td>
+                        <td>08h às 17h</td>
+                    </tr>
+
+                    <tr>
+                        <td>Quinta-feira</td>
+                        <td>08h às 17h</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sexta-feira</td>
+                        <td>08h às 17h</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <!-- Formulário de contato -->
+        <section id="contato">
+
+            <h2>Entre em Contato</h2>
+
+            <p>
+                Preencha o formulário abaixo para enviar
+                dúvidas, sugestões ou mensagens.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="nome">Nome:</label>
+
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite seu nome"
+                    required
+                    minlength="3"
+                >
+
+                <label for="email">E-mail:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu e-mail"
+                    required
+                >
+
+                <label for="mensagem">Mensagem:</label>
+
+                <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    placeholder="Digite sua mensagem"
+                    rows="5"
+                    required
+                    minlength="5"
+                ></textarea>
+
+                <button type="submit">
+                    Enviar mensagem
+                </button>
+
+            </form>
+
+            <!-- Confirmação do formulário -->
+            <p id="confirmacao" aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+
+        <p>Biblioteca Comunitária Saber</p>
+
+        <p>Educação, leitura e cultura para todos.</p>
+
+        <p>&copy; 2026 - Todos os direitos reservados.</p>
+
+    </footer>
+
+    <!-- Conexão com JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

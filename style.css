@@ -1,0 +1,383 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f5f8;
+    color: #263445;
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+header {
+    background-color: #17365d;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px 20px 20px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dce8f5;
+}
+
+
+/* =====================================
+   MENU DE NAVEGAÇÃO
+===================================== */
+
+nav {
+    margin-top: 25px;
+    position: relative;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+}
+
+nav a:hover {
+    color: #a9d5f5;
+}
+
+nav a:focus {
+    outline: 2px solid #ffffff;
+    outline-offset: 5px;
+}
+
+
+/* =====================================
+   BOTÕES DO CABEÇALHO
+===================================== */
+
+.botoes-cabecalho {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.botoes-cabecalho button {
+    background-color: #ffffff;
+    color: #17365d;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botoes-cabecalho button:hover {
+    background-color: #dce8f5;
+}
+
+#dataHora {
+    margin-top: 15px;
+    color: #dce8f5;
+    font-size: 14px;
+}
+
+#mensagemBoasVindas {
+    margin-top: 15px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   CONTEÚDO PRINCIPAL
+===================================== */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    border: 1px solid #e1e6ed;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: #17365d;
+    margin-bottom: 15px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   SELETORES POR ID E CLASSE
+===================================== */
+
+#inicio {
+    border-left: 5px solid #17365d;
+}
+
+.destaque {
+    font-size: 18px;
+    font-weight: bold;
+    color: #17365d;
+}
+
+
+/* =====================================
+   IMAGEM
+===================================== */
+
+section img {
+    display: block;
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    margin: 20px auto 0;
+    border-radius: 8px;
+}
+
+
+/* =====================================
+   LISTA DE SERVIÇOS
+===================================== */
+
+section ul {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 8px;
+}
+
+
+/* =====================================
+   TABELA DE HORÁRIOS
+===================================== */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #d5dce5;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #17365d;
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #edf3f9;
+}
+
+
+/* =====================================
+   FORMULÁRIO
+===================================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd3df;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #6a9bc9;
+    border-color: #17365d;
+}
+
+textarea {
+    resize: vertical;
+}
+
+
+/* =====================================
+   BOTÃO DE ENVIO
+===================================== */
+
+button {
+    background-color: #17365d;
+    color: #ffffff;
+    border: none;
+    padding: 13px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #245486;
+}
+
+button:focus {
+    outline: 2px solid #17365d;
+    outline-offset: 3px;
+}
+
+
+/* =====================================
+   CONFIRMAÇÃO DO FORMULÁRIO
+===================================== */
+
+#confirmacao {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #247a43;
+}
+
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    background-color: #17365d;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+
+/* =====================================
+   MODO ESCURO
+===================================== */
+
+body.tema-escuro {
+    background-color: #17202b;
+    color: #f1f1f1;
+}
+
+body.tema-escuro section {
+    background-color: #263445;
+    color: #f1f1f1;
+    border-color: #46566a;
+}
+
+body.tema-escuro section h2,
+body.tema-escuro .destaque {
+    color: #a9d5f5;
+}
+
+body.tema-escuro input,
+body.tema-escuro textarea {
+    background-color: #35465a;
+    color: #ffffff;
+    border-color: #718096;
+}
+
+body.tema-escuro input::placeholder,
+body.tema-escuro textarea::placeholder {
+    color: #d0d9e4;
+}
+
+body.tema-escuro tbody tr:nth-child(even) {
+    background-color: #35465a;
+}
+
+body.tema-escuro th {
+    background-color: #10243c;
+}
+
+body.tema-escuro #confirmacao {
+    color: #8ee0a5;
+}
+
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    section {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    .botoes-cabecalho {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .botoes-cabecalho button {
+        width: 100%;
+        max-width: 280px;
+    }
+
+}
